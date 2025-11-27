@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Start med disse grunnleggende stilene */
+
+.header {
+    background-color: #4CAF50;
+    font-size: x-large;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.nav {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.main-content {
+    text-align: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #ddd;
+    padding: 20px;
+    flex: 3;
+}
+
+.sidebar {
+    text-align: center;
+    align-items: center;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #ddd;
+    padding: 20px;
+    flex: 1;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}

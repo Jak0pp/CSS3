@@ -1,0 +1,22 @@
+.bilde{
+    display: flex;
+    background-image: url("jordan-shirt.jpg");
+    background-size: cover;
+    height: 40rem;
+    width: 40rem;
+    font-family: arial black;
+    position: relative;
+}
+
+.text{
+    visibility: hidden;
+    background-color: darkgrey;
+    position: absolute;
+    color: black;
+    font-size: 1rem;
+}
+
+.bilde:hover .text{
+    cursor: pointer;
+    visibility: visible;
+}
